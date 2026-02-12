@@ -1,1 +1,60 @@
-/* Add styles here */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --primary-color: #6a11cb;
+    --secondary-color: #2575fc;
+    --background-gradient-start: #1a2a6c;
+    --background-gradient-middle: #b21f1f;
+    --background-gradient-end: #fdbb2d;
+    --text-color: #ffffff;
+    --card-background: rgba(255, 255, 255, 0.05);
+    --card-border-color: rgba(255, 255, 255, 0.2);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(45deg, var(--background-gradient-start), var(--background-gradient-middle), var(--background-gradient-end));
+    color: var(--text-color);
+    margin: 0;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADIAAAAyCAMAAAAp4XiGAAAAA3NCSVQICAjb4U/gAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAFVBMVEX///9/f39/f39/f39/f39/f39/f39/f38P3m4ZAAAACHRSTlMAAABCY2VoYmlnaJ3g3AAAAFJJREFUSIntytkRAgAQA8E/S1iA/xcVWx2EvE/Nsgtq3oHEw9tZfG/vJwbA21n8bu8nBqgdwPtaPE8sCMAjb8+OEBgE+B8E4BUMgno9v2c2O54wN92jUn93g/gDAAAAAElFTkSuQmCC');
+    opacity: 0.05;
+    pointer-events: none;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-color);
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+main {
+    width: 90%;
+    max-width: 500px;
+}
+
+footer {
+    position: absolute;
+    bottom: 1rem;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+}
